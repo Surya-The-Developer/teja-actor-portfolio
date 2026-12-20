@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palepu Dhana Teja Swaroop | Actor Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #0b0c10;
+      color: #f1f5f9;
+      line-height: 1.6;
+    }
+    .hero {
+      min-height: 82vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 48px 20px;
+      background: radial-gradient(circle at top, #1f2937 0%, #0b0c10 70%);
+      border-bottom: 1px solid #1e293b;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border: 1px solid #d4af37;
+      color: #d4af37;
+      border-radius: 999px;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+    .subtitle {
+      color: #94a3b8;
+      max-width: 620px;
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+    .cta-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn {
+      padding: 12px 26px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s, opacity 0.15s;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.92; }
+    .btn-primary { background: #d4af37; color: #0b0c10; }
+    .btn-secondary { border: 1px solid #475569; color: #f8fafc; }
+    section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      font-size: 1.6rem;
+      color: #d4af37;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+    .bio {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      background: #111827;
+      padding: 24px;
+      border-radius: 12px;
+      border-left: 4px solid #d4af37;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #111827;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #1e293b;
+    }
+    .card-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #94a3b8;
+      margin-bottom: 6px;
+    }
+    .card-value {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #f8fafc;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+    .photo-slot {
+      background: #111827;
+      border: 1px dashed #334155;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+    .photo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .exp-card {
+      background: #111827;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #1e293b;
+    }
+    .exp-title { font-size: 1.2rem; font-weight: 600; margin-bottom: 6px; }
+    .exp-meta { color: #d4af37; font-size: 0.95rem; margin-bottom: 10px; }
+    .contact-box {
+      text-align: center;
+      background: #111827;
+      padding: 36px 24px;
+      border-radius: 14px;
+      border: 1px solid #1e293b;
+    }
+    .contact-info {
+      color: #cbd5e1;
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+    }
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: #64748b;
+      font-size: 0.9rem;
+      border-top: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <span class="badge">Aspiring Film Actor</span>
+    <h1>Palepu Dhana Teja Swaroop</h1>
+    <p class="subtitle">
+      Telugu &bull; Hindi &bull; English &nbsp;|&nbsp; Available in Hyderabad, Bengaluru &amp; Kakinada
+    </p>
+    <div class="cta-group">
+      <a class="btn btn-primary" href="tel:+918309239990">Call / WhatsApp: +91 8309239990</a>
+      <a class="btn btn-secondary" href="mailto:swarooppalepu143@gmail.com">Email for Casting</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p class="bio">
+      Passionate aspiring film actor driven by powerful storytelling and authentic on-screen performances. Ready to bring energy, versatility, and dedication to cinema, web series, and short films.
+    </p>
+  </section>
+
+  <section id="profile">
+    <h2>Casting Profile</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-label">Age</div>
+        <div class="card-value">23 Years</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Height</div>
+        <div class="card-value">5'9"</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Languages</div>
+        <div class="card-value">Telugu, Hindi, English</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Native</div>
+        <div class="card-value">Kakinada</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Available Locations</div>
+        <div class="card-value">Hyderabad &amp; Bengaluru</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Headshots &amp; Gallery</h2>
+    <div class="gallery-grid">
+      <div class="photo-slot">
+        <img src="photo1.jpg" alt="Close-up headshot" onerror="this.parentElement.innerHTML='Upload photo1.jpg<br>(Close-up Headshot)'" />
+      </div>
+      <div class="photo-slot">
+        <img src="photo2.jpg" alt="Mid-shot portrait" onerror="this.parentElement.innerHTML='Upload photo2.jpg<br>(Mid-shot Portrait)'" />
+      </div>
+      <div class="photo-slot">
+        <img src="photo3.jpg" alt="Full-length shot" onerror="this.parentElement.innerHTML='Upload photo3.jpg<br>(Full-length Photo)'" />
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="exp-card">
+      <div class="exp-title">Junior Artist</div>
+      <div class="exp-meta">3 Days On-Set Experience</div>
+      <p style="color:#cbd5e1;">
+        Hands-on exposure to film set discipline, camera blocking, direction cues, and live production environments.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact &amp; Casting Inquiries</h2>
+    <div class="contact-box">
+      <p class="contact-info">
+        Available for auditions, feature films, web series, short films, and commercial projects.<br />
+        <strong>Phone / WhatsApp:</strong> +91 8309239990 &nbsp;|&nbsp; <strong>Email:</strong> swarooppalepu143@gmail.com
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="tel:+918309239990">Call Now</a>
+        <a class="btn btn-secondary" href="mailto:swarooppalepu143@gmail.com">Send Email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Palepu Dhana Teja Swaroop &nbsp;|&nbsp; Actor Portfolio
+  </footer>
+</body>
+</html>
